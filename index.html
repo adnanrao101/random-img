@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+    <header>
+      <div>
+        <h1>Random Image Generator</h1>
+        <p>Generate random images (picsum.photos). Responsive grid, adjust size & count.</p>
+      </div>
+      <div><!-- spare space for future --></div>
+    </header>
+
+    <div class="controls" id="controls">
+      <div class="control-group">
+        <label for="count">Count</label>
+        <input type="number" id="count" min="1" max="50" value="8" class="">
+      </div>
+
+      <div class="control-group">
+        <label for="width">Width</label>
+        <input type="number" id="width" min="40" max="2000" value="400" class="small">
+      </div>
+
+      <div class="control-group">
+        <label for="height">Height</label>
+        <input type="number" id="height" min="40" max="2000" value="300" class="small">
+      </div>
+
+      <div class="control-group">
+        <label for="grayscale">Grayscale</label>
+        <select id="grayscale">
+          <option value="none">Color</option>
+          <option value="grayscale">Grayscale</option>
+        </select>
+      </div>
+
+      <button id="generateBtn">Generate</button>
+
+      <div class="note">Tip: Up to 50 images. Use smaller sizes for faster loading.</div>
+    </div>
+
+    <div class="grid" id="grid" aria-live="polite"></div>
+
+    <footer>Images provided by <a href="https://picsum.photos" target="_blank" style="color:inherit;text-decoration:underline">picsum.photos</a></footer>
+  </div>
+
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
